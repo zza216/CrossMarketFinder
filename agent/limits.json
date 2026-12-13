@@ -1,0 +1,38 @@
+{
+  "budget": {
+    "mode": "percent_range",
+    "reference": "new_retail_median",
+    "band_pct": 50,
+    "allow_user_target_override": true
+  },
+  "condition": {
+    "ladder": [
+      "new",
+      "like-new",
+      "refurb",
+      "good",
+      "acceptable"
+    ],
+    "floor": "acceptable"
+  },
+  "warranty": {
+    "require": true,
+    "min_months": 1
+  },
+  "seller": {
+    "min_rating": 4.5,
+    "min_reviews": 50
+  },
+  "delivery": {
+    "max_days": 4
+  },
+  "scoring": {
+    "weights": {
+      "price": 40,
+      "condition": 20,
+      "trust": 20,
+      "warranty": 12,
+      "delivery": 8
+    }
+  }
+}

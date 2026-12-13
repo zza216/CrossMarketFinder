@@ -1,0 +1,22 @@
+# build + tooling
+.build/
+*.app/
+# ...except the prebuilt macOS app, which ships for the friend hand-off
+!notch/CrossMarketFinder.app/
+__pycache__/
+*.pyc
+.DS_Store
+# secrets: never commit
+.env
+*.env
+!*.env.example
+# local media (large; never committed)
+WEB-UI/Media/
+*.mp4
+
+# pi agent workspace state (sockets, locks, push tokens) - never commit
+.pi-web/
+
+# runtime state + logs (created on first run)
+agent/watchdog.json
+agent/data/*.log

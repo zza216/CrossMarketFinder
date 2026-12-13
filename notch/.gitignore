@@ -1,0 +1,3 @@
+.build/
+# The prebuilt app is committed on purpose: a friend can open it without a
+# Swift toolchain. Rebuild it with ./build-app.sh whenever the sources change.

@@ -1,0 +1,12 @@
+{
+  "currency": "USD",
+  "items": [
+    {
+      "id": "apple-pencil-2",
+      "label": "Apple Pencil (2nd Generation)",
+      "query": "Apple Pencil 2nd Generation",
+      "genuine_ids": ["A2051", "MU8F2AM"],
+      "sources": ["ebay"]
+    }
+  ]
+}

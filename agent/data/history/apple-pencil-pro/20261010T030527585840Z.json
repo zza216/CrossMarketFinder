@@ -1,0 +1,59 @@
+{
+  "item_id": "apple-pencil-pro",
+  "fetched_at": "20261010T030527585840Z",
+  "count": 4,
+  "listings": [
+    {
+      "id": "demo-1",
+      "title": "Apple Pencil Pro (2024) - Sealed",
+      "price": 114.24,
+      "shipping": 0.0,
+      "condition": "new",
+      "seller_rating": 4.8,
+      "reviews": 1200,
+      "url": "https://example.com/demo-1",
+      "landed": 114.24,
+      "source": "demo",
+      "currency": "USD"
+    },
+    {
+      "id": "demo-2",
+      "title": "Apple Pencil Pro - Open box",
+      "price": 99.84,
+      "shipping": 4.99,
+      "condition": "like-new",
+      "seller_rating": 4.7,
+      "reviews": 430,
+      "url": "https://example.com/demo-2",
+      "landed": 104.83,
+      "source": "demo",
+      "currency": "USD"
+    },
+    {
+      "id": "demo-3",
+      "title": "Apple Pencil Pro - Refurbished",
+      "price": 94.56,
+      "shipping": 0.0,
+      "condition": "refurb",
+      "seller_rating": 4.6,
+      "reviews": 210,
+      "url": "https://example.com/demo-3",
+      "landed": 94.56,
+      "source": "demo",
+      "currency": "USD"
+    },
+    {
+      "id": "demo-4",
+      "title": "Apple Pencil Pro - Like new (new seller)",
+      "price": 91.2,
+      "shipping": 0.0,
+      "landed": 91.2,
+      "condition": "like-new",
+      "seller_rating": 4.9,
+      "reviews": 75,
+      "url": "https://example.com/demo-4",
+      "source": "demo",
+      "currency": "USD"
+    }
+  ]
+}
